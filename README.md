@@ -150,6 +150,8 @@ Early reports from the launch version. Open a PR if you have a fix or workaround
 
 _Discords, subreddits and forums — PRs welcome._
 
+- [Turnfeed](https://turnfeedapp.com) — Independent social feed where you can ask your Dot to read public posts aloud or publish a reply you’ve reviewed.
+
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.
