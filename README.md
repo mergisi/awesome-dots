@@ -104,6 +104,7 @@ Dots connect to apps through ChatGPT plugins, so building a plugin is how develo
 
 - [dot-panel](https://github.com/graydeon/dot-panel) — Touch-first companion dashboard for ChatGPT dots.
 - [dots-mcp](https://github.com/mergisi/dots-mcp) — MCP server to search dots resources from Claude, Cursor and other MCP clients.
+- [Switchboard](https://github.com/useswitchboard/switchboard) — Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents. Unofficial, works with Dots.
 
 ## Alternatives
 
